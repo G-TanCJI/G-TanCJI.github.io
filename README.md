@@ -1,5 +1,6 @@
 ===================================
 ClikTrak - User Guide
+===================================
 
 A simple, no-nonsense metronome app. By G'TanCJI.
 
